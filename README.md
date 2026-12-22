@@ -5,9 +5,9 @@
 <h1 align="center">BelegKiste</h1>
 
 <p align="center">
-  <strong>Angebote und Rechnungen erstellen, prüfen und versenden.</strong><br>
-  BelegKiste führt dich vom ersten Entwurf bis zur fertigen E-Mail.<br>
-  Für Selbstständige und kleine Unternehmen, die ihre Dokumente auf dem eigenen Server verwalten.
+  <strong>Vom ersten Angebot bis zum letzten Zahlungseingang.</strong><br>
+  Eine selbst gehostete Webanwendung für Selbstständige und kleine Unternehmen.<br>
+  Kunden, Leistungen, Rechnungen und Belege bleiben im selben Vorgang zusammen.
 </p>
 
 <p align="center">
@@ -17,6 +17,8 @@
   <img alt="E-Rechnung mit ZUGFeRD und XRechnung" src="https://img.shields.io/badge/E--Rechnung-ZUGFeRD%20%C2%B7%20XRechnung-174d91?style=flat-square">
   <a href="https://github.com/dbjspy/BelegKiste/blob/HEAD/LICENSE"><img alt="Lizenz Apache 2.0" src="https://img.shields.io/badge/Lizenz-Apache%202.0-174d91?style=flat-square"></a>
 </p>
+
+![Rechnung erstellen in BelegKiste – links die Leistungen für ein Fotoshooting, rechts die Live-Vorschau der Rechnung](assets/belegkiste/dokumentenerstellung.png)
 
 <p align="center">
   <a href="#erstellen">Dokumente erstellen</a> ·
