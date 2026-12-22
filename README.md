@@ -5,9 +5,9 @@
 <h1 align="center">BelegKiste</h1>
 
 <p align="center">
-  <strong>Vom ersten Angebot bis zum letzten Zahlungseingang.</strong><br>
-  Eine selbst gehostete Webanwendung für Selbstständige und kleine Unternehmen.<br>
-  Kunden, Leistungen, Rechnungen und Belege bleiben im selben Vorgang zusammen.
+  <strong>Angebote und Rechnungen erstellen, prüfen und versenden.</strong><br>
+  BelegKiste führt dich vom ersten Entwurf bis zur fertigen E-Mail.<br>
+  Für Selbstständige und kleine Unternehmen, die ihre Dokumente auf dem eigenen Server verwalten.
 </p>
 
 <p align="center">
@@ -19,86 +19,87 @@
 </p>
 
 <p align="center">
-  <a href="#funktionen">Funktionen</a> ·
+  <a href="#erstellen">Dokumente erstellen</a> ·
+  <a href="#versand">Versenden</a> ·
   <a href="#vorgang">Vorgänge</a> ·
-  <a href="#versand">Versand</a> ·
-  <a href="#forderungen">Forderungen</a> ·
-  <a href="#belege">Belegerkennung</a> ·
-  <a href="#betrieb">Betrieb</a> ·
+  <a href="#betrieb">Self-Hosting</a> ·
   <a href="#ausblick">Roadmap</a>
 </p>
 
-> [!NOTE]
-> **Projektvorschau · 0.7.0-alpha.1**  
-> Hier findest du Screenshots und die Entwicklungsplanung. Der vollständige Anwendungsquellcode ist in diesem Repository noch nicht verfügbar. Die gezeigten Daten sind erfunden.
-
-![Startseite mit offenen Rechnungen, Zahlungseingängen und ausstehendem Versand](assets/belegkiste/uebersicht.png)
-
-<p align="center"><em>Ein Beispiel aus der Alpha mit Testdaten. Die Rechnung über 278,35 € ist offen. Der Versand steht noch aus.</em></p>
-
-## Was steht heute an?
-
-Eine Rechnung ist fertig. Hat der Kunde sie schon bekommen? Wie viel ist noch offen? Und welcher Schritt steht als Nächstes an? BelegKiste zeigt dir diese Informationen zusammen mit dem zugehörigen Auftrag. Von der Übersicht gelangst du direkt zum Beleg.
+> **Alpha-Vorschau** · Die Screenshots zeigen Testdaten. Der vollständige Anwendungsquellcode ist in diesem Repository noch nicht verfügbar.
 
 <a id="funktionen"></a>
-## Funktionen auf einen Blick
+<a id="erstellen"></a>
+## Vom Angebot zur fertigen Rechnung
 
-| Bereich | Was du damit machen kannst |
+Du hast ein Fotoshooting mit 20 bearbeiteten Bildern angeboten. Später bestellt der Kunde fünf weitere. In BelegKiste hältst du die zusätzlichen Bilder als Nachtrag fest. Beim Abrechnen kannst du im selben Vorgang prüfen, was vereinbart war und welche Leistungen du schon berechnet hast.
+
+### Welches Dokument brauchst du?
+
+| Du möchtest … | Passende Dokumente |
 | --- | --- |
-| **Kunden & Leistungen** | Kontaktdaten pflegen, häufige Leistungen wiederverwenden und den bisherigen Schriftverkehr zuordnen. |
-| **Angebote & Aufträge** | Kostenvoranschläge und Angebote getrennt erstellen, Änderungen festhalten und Nachträge zum Auftrag hinzufügen. |
-| **Rechnungen** | Anzahlungen, Abschläge und Teilleistungen abrechnen, eine Schlussrechnung erstellen oder eine Rechnung korrigieren. |
-| **Dokumente** | PDFs mit LaTeX erzeugen, E-Rechnungen vorbereiten und festgeschriebene Originale wiederfinden. |
-| **Zahlungen** | Teilzahlungen erfassen, offene Beträge prüfen und bei Bedarf eine Quittung ausstellen. |
-| **Ausgaben & EÜR** | Eingangsbelege erfassen, erkannte Daten prüfen und die Einnahmenüberschussrechnung als PDF oder Excel-Datei ausgeben. |
-| **Zusammenarbeit** | Mehrere Mandanten verwalten und Aufgaben über Benutzerrollen verteilen. |
+| einen Preis nennen oder Kosten schätzen | Angebot, Kostenvoranschlag |
+| einen Auftrag bestätigen oder ändern | Auftragsbestätigung, Nachtrag |
+| vorab oder in Etappen abrechnen | Anzahlungsrechnung, Abschlagsrechnung, Teilrechnung |
+| den Auftrag abrechnen | Rechnung, Schlussrechnung |
+| eine Rechnung berichtigen | Rechnungskorrektur, Ergänzungsrechnung, Stornorechnung |
+| eine Zahlung bestätigen | Quittung |
 
-<a id="vorgang"></a>
-## Ein Auftrag, alle zugehörigen Dokumente
+Die Schritte passen sich der Dokumentart an. Beim Angebot legst du etwa die Gültigkeit fest. Bei einer Rechnung bestimmst du, wann und wie der Kunde zahlen soll.
 
-Du hast 20 Bilder angeboten, der Kunde bestellt später fünf weitere. Im Vorgang kannst du die zusätzlichen Leistungen als Nachtrag festhalten. Beim Abrechnen siehst du, welche Leistungen zum Auftrag gehören und was bereits berechnet wurde.
+### So erstellst du eine Rechnung
 
-Der Verlauf führt von der Rechnung über die Zahlung bis zum Abschluss. Ein Klick auf eine frühere Station bringt dich zurück zu den zugehörigen Unterlagen.
+| Schritt | Was du bearbeitest |
+| :--- | :--- |
+| **1 · Kunde** | Wähle den Empfänger und prüfe Rechnungsadresse, Dokumentnummer und Vorgangsbezug. |
+| **2 · Leistungen** | Übernimm gespeicherte Leistungen oder ergänze eigene Positionen. Prüfe Mengen, Preise, Rabatte und die Gesamtsumme. |
+| **3 · Zahlung** | Lege Zahlungsart, Zahlungsziel und Verwendungszweck fest. |
+| **4 · Texte** | Passe Einleitung und Schlusstext an. Wähle Vorlage, Farbe und Sprache für dein Dokument. |
+| **5 · Prüfen** | Kontrolliere die Angaben und das fertige Layout in der Vorschau, bevor du die Rechnung festschreibst. |
 
-![Vorgang mit festgeschriebener Rechnung, offenem Versand und nächster Aktion](assets/belegkiste/vorgang.png)
+**Doch 25 statt 20 Bilder?** Klicke in der Schrittleiste direkt auf **Leistungen**, ändere die Menge und kehre zu **Prüfen** zurück. Die bereits eingegebenen Texte und Zahlungsangaben bleiben erhalten.
+
+### PDF und E-Rechnung
+
+BelegKiste erzeugt die PDF-Ansicht mit LaTeX. Für elektronische Rechnungen stehen je nach Beleg und eingerichteten Prüfwerkzeugen zwei Formate zur Verfügung.
+
+- **ZUGFeRD** kombiniert die lesbare PDF-Rechnung mit eingebetteten Rechnungsdaten.
+- **XRechnung** liefert die strukturierten Rechnungsdaten als XML-Datei.
 
 <a id="versand"></a>
-## Vor dem Versand beide Seiten prüfen
+## Dokument versenden
 
-Links wählst du Empfänger und Versandweg. Rechts wechselst du zwischen der Nachricht und dem eigentlichen Dokument. So kannst du den Betrag, die Fälligkeit und den Anhang kontrollieren, bevor du die E-Mail abschickst.
+Öffne **Dokument versenden** direkt am fertigen Beleg. Links bearbeitest du die Versandangaben. Rechts wechselst du zwischen **Nachricht** und **Dokument**, um Anschreiben und Anhang vor dem Versand zu vergleichen.
 
-Den Brief schon zur Post gebracht oder die Rechnung persönlich übergeben? Halte den Versandweg direkt am Dokument fest.
+![Versand einer Rechnung mit den Schritten Empfänger, Nachricht und Prüfen und senden sowie der E-Mail-Vorschau](assets/belegkiste/versand.png)
 
-![Versandseite mit Auswahl des Versandwegs und Vorschau der E-Mail](assets/belegkiste/versand.png)
+1. **Empfänger wählen.** Prüfe die Zieladresse und wähle den Versandweg.
+2. **Nachricht bearbeiten.** Passe Betreff und E-Mail-Text an und ergänze bei Bedarf weitere Anhänge.
+3. **Prüfen und senden.** Vergleiche Empfänger, Rechnungsbetrag und Anhang. Ist alles richtig, wähle **E-Mail senden**.
 
-<details>
-<summary><strong>Welche Rechnungsformate unterstützt BelegKiste?</strong></summary>
+**Per Post oder persönlich übergeben?** Halte die Übergabe direkt am Dokument fest. Bei E-Mails kannst du den Versandstatus im Postausgang nachsehen.
 
-- **ZUGFeRD** verbindet eine lesbare PDF-Rechnung mit eingebetteten strukturierten Rechnungsdaten.
-- **XRechnung** stellt die Rechnungsdaten als XML für die maschinelle Verarbeitung bereit.
+<a id="vorgang"></a>
+## Beim nächsten Mal direkt weiterarbeiten
 
-Welche Ausgabe verfügbar ist, hängt vom Beleg und den eingerichteten Prüfwerkzeugen ab. Kontrolliere das gewünschte Format vor dem Versand.
+Im Vorgang findest du Angebot, Nachtrag und Rechnung zusammen. Im Beispiel ist die Rechnung bereits festgeschrieben. Der Versand steht noch aus. Über **Rechnung versenden** öffnest du die passende Versandseite.
 
-</details>
+![Vorgang mit festgeschriebener Rechnung und der nächsten Aktion Rechnung versenden](assets/belegkiste/vorgang.png)
 
 <a id="forderungen"></a>
-## Offen ist nicht automatisch überfällig
-
-Im Beispiel sind noch **278,35 €** offen. Davon sind **0,00 €** überfällig. Die Rechnung steht in der Liste, aber eine Mahnung ist noch kein Thema.
-
-Unter **Finanzen → Forderungen** kannst du offene Posten, Mahnstufen und die Übergabe an das Forderungsmanagement verfolgen. Über die verlinkte Nummer kommst du direkt zur Rechnung oder zum Vorgang.
-
-![Forderungsübersicht mit offenen Posten, Fälligkeit und Link zum Vorgang](assets/belegkiste/forderungen.png)
+Nach dem Versand kannst du Zahlungen erfassen und bei Bedarf unter **Finanzen → Forderungen** offene Posten und Mahnstufen einsehen.
 
 <a id="belege"></a>
-## Belege erfassen und Zahlungen abgleichen
+<details>
+<summary><strong>Weitere Funktionen für Belege und Buchhaltung</strong></summary>
 
-Du kannst Rechnungen und Kassenbons als Datei oder Foto erfassen. BelegKiste liest vorhandene strukturierte Daten, PDF-Text oder per OCR erkannten Text aus. Prüfe besonders Lieferant, Datum, Steuer und Betrag, bevor du die Ausgabe übernimmst.
+- Eingangsrechnungen und Kassenbons als Foto oder Datei erfassen und erkannte Angaben prüfen.
+- Transaktionsbelege ohne direkte Bankanbindung mit Rechnungen vergleichen.
+- Die Einnahmenüberschussrechnung (EÜR) als PDF oder Excel-Datei ausgeben.
 
-Für den Zahlungsabgleich kannst du Transaktionsbelege hochladen. Eine direkte Bankanbindung ist dafür nicht erforderlich. Prüfe den tatsächlichen Zahlungseingang, bevor du eine Rechnung als bezahlt markierst.
+Belegerkennung und Zahlungsabgleich befinden sich in der Alpha. Kontrolliere die ausgelesenen Beträge und den tatsächlichen Zahlungseingang vor der Übernahme.
 
-> [!IMPORTANT]
-> **BelegKiste ist in der Alpha.** Die abgebildeten Ansichten stammen aus einem lokalen Entwicklungsstand. Verwende zum Ausprobieren Testdaten. Prüfe insbesondere Ergebnisse der Belegerkennung und des Zahlungsabgleichs manuell.
+</details>
 
 <a id="betrieb"></a>
 ## Betrieb auf dem eigenen Server
@@ -139,11 +140,11 @@ Plane für die Sicherung sowohl die Datenbank als auch den Dokumentenspeicher ei
 <a id="ausblick"></a>
 ## Roadmap bis Version 1.0
 
-Wir entwickeln BelegKiste zuerst für den Betrieb auf dem eigenen Server. Im Mittelpunkt stehen durchgängige Abläufe vom Angebot bis zum Zahlungseingang und die Frage, wie du deine Installation zuverlässig sichern und aktualisieren kannst.
+Für Version 1.0 prüfen wir den gesamten Ablauf von der Dokumentenerstellung bis zum Versand. Dazu kommen die Einrichtung, Sicherung und Aktualisierung auf dem eigenen Server.
 
 | Etappe | Was wir vorhaben |
 | --- | --- |
-| **0.7 · Alpha** – aktuell | Die Versionsanzeige ist eingebaut. Als Nächstes folgen die Änderungshistorie, automatische Prüfungen bei jeder Änderung und Tests für gleichzeitige Datenbankzugriffe. |
+| **0.7 · Alpha** – aktuell | Versionsanzeige und Änderungshistorie sind umgesetzt. Wir arbeiten an automatischen Prüfungen und zuverlässigem Speichern bei gleichzeitigen Änderungen. |
 | **0.8 · Alpha** | Die Einrichtung Schritt für Schritt führen, die Systemverwaltung vom Arbeitsbereich trennen und Sicherung, Wiederherstellung und Updates zusammenführen. Ab 0.8.0 konzentrieren wir uns auf die Prüfung und Stabilisierung der Kernabläufe. |
 | **0.9 · Geschlossene Beta** | Mit einem begrenzten Teilnehmerkreis vollständige Geschäftsvorgänge erproben, Rückmeldungen einarbeiten und mindestens 14 stabile Betriebstage in Folge dokumentieren. |
 | **1.0 · Freigabekandidat** | Die konkrete Version erneut testen und die Ergebnisse der unabhängigen Sicherheits-, Datenschutz- und steuerlichen Prüfungen auswerten. |
