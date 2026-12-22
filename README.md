@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="Entwicklungsstand Alpha" src="https://img.shields.io/badge/Status-Alpha-ffcd1c?style=flat-square">
+  <img alt="Entwicklungsstand 0.7.0-alpha.1" src="https://img.shields.io/badge/Version-0.7.0--alpha.1-ffcd1c?style=flat-square">
   <img alt="Betrieb auf dem eigenen Server" src="https://img.shields.io/badge/Betrieb-Self--Hosting-174d91?style=flat-square">
   <img alt="E-Rechnung mit ZUGFeRD und XRechnung" src="https://img.shields.io/badge/E--Rechnung-ZUGFeRD%20%C2%B7%20XRechnung-174d91?style=flat-square">
   <a href="https://github.com/dbjspy/BelegKiste/blob/HEAD/LICENSE"><img alt="Lizenz Apache 2.0" src="https://img.shields.io/badge/Lizenz-Apache%202.0-174d91?style=flat-square"></a>
@@ -22,9 +22,14 @@
   <a href="#vorgang">Vorgänge</a> ·
   <a href="#versand">Versand</a> ·
   <a href="#forderungen">Forderungen</a> ·
+  <a href="#belege">Belegerkennung</a> ·
   <a href="#betrieb">Betrieb</a> ·
-  <a href="#ausblick">Ausblick</a>
+  <a href="#ausblick">Roadmap</a>
 </p>
+
+> [!NOTE]
+> **Projektvorschau · 0.7.0-alpha.1**  
+> Hier findest du Screenshots und die Entwicklungsplanung. Der vollständige Anwendungsquellcode ist in diesem Repository noch nicht verfügbar. Die gezeigten Daten sind erfunden.
 
 ![Startseite mit offenen Rechnungen, Zahlungseingängen und ausstehendem Versand](assets/belegkiste/uebersicht.png)
 
@@ -84,6 +89,7 @@ Unter **Finanzen → Forderungen** kannst du offene Posten, Mahnstufen und die �
 
 ![Forderungsübersicht mit offenen Posten, Fälligkeit und Link zum Vorgang](assets/belegkiste/forderungen.png)
 
+<a id="belege"></a>
 ## Belege erfassen und Zahlungen abgleichen
 
 Du kannst Rechnungen und Kassenbons als Datei oder Foto erfassen. BelegKiste liest vorhandene strukturierte Daten, PDF-Text oder per OCR erkannten Text aus. Prüfe besonders Lieferant, Datum, Steuer und Betrag, bevor du die Ausgabe übernimmst.
@@ -130,11 +136,39 @@ Plane für die Sicherung sowohl die Datenbank als auch den Dokumentenspeicher ei
 </details>
 
 <a id="ausblick"></a>
-## Auf dem Weg zu Version 1.0
+## Roadmap bis Version 1.0
 
-- Belegerkennung und Zahlungsabgleich mit schwierigen Vorlagen zuverlässiger machen.
-- Datenschutzanfragen und Versandfreigaben direkt in die Arbeitsabläufe einbinden.
-- Browserprüfungen, gleichzeitige Datenbankzugriffe und Wiederherstellung vor einer Veröffentlichung systematisch testen.
+Wir entwickeln BelegKiste zuerst für den Betrieb auf dem eigenen Server. Im Mittelpunkt stehen durchgängige Abläufe vom Angebot bis zum Zahlungseingang und die Frage, wie du deine Installation zuverlässig sichern und aktualisieren kannst.
+
+| Etappe | Was wir vorhaben |
+| --- | --- |
+| **0.7 · Alpha** – aktuell | Die Versionsanzeige ist eingebaut. Als Nächstes folgen die Änderungshistorie, automatische Prüfungen bei jeder Änderung und Tests für gleichzeitige Datenbankzugriffe. |
+| **0.8 · Alpha** | Die Einrichtung Schritt für Schritt führen, die Systemverwaltung vom Arbeitsbereich trennen und Sicherung, Wiederherstellung und Updates zusammenführen. Ab 0.8.0 konzentrieren wir uns auf die Prüfung und Stabilisierung der Kernabläufe. |
+| **0.9 · Geschlossene Beta** | Mit einem begrenzten Teilnehmerkreis vollständige Geschäftsvorgänge erproben, Rückmeldungen einarbeiten und mindestens 14 stabile Betriebstage in Folge dokumentieren. |
+| **1.0 · Freigabekandidat** | Die konkrete Version erneut testen und die Ergebnisse der unabhängigen Sicherheits-, Datenschutz- und steuerlichen Prüfungen auswerten. |
+
+Für **Version 1.0** gibt es noch keinen festen Termin. Voraussetzung sind bestandene Pflichtprüfungen, eine erfolgreiche Wiederherstellungsprobe, keine offenen schwerwiegenden Fehler und die ausdrückliche Freigabe durch die Projektleitung.
+
+### Geplant für den eigenen Server
+
+- **Systemverwaltung** – Betreiber sollen Systemzustand, Speicher, E-Mail-Versand und Sicherungen an einer Stelle prüfen können. Die Verwaltung des eigenen Mandanten bleibt im normalen Arbeitsbereich.
+- **Updates über GitHub** – BelegKiste soll neue Versionen melden und die Änderungen anzeigen. Nach deiner Bestätigung soll die Installation die Herkunft des Updates prüfen, eine Sicherung anlegen und anschließend die Kernfunktionen testen.
+- **Wiederherstellung** – Schlägt ein Update fehl, sollen Anwendung, Datenbank und Dokumente gemeinsam auf den letzten funktionierenden Stand zurückkehren.
+
+<details>
+<summary><strong>Ideen für die Zeit nach 1.0</strong></summary>
+
+| Bereich | Geplante Erweiterungen |
+| --- | --- |
+| Kunden und Dokumente | Kundenportal, digitale Angebotsannahme, wiederkehrende Rechnungen, Lieferscheine und freie Anschreiben |
+| Organisation | Zeiterfassung, Projekte, Kalender, Wiedervorlagen und Finanzprognosen |
+| Buchhaltung | DATEV-Export, Steuerberaterzugang, Datenimport und mobile Belegerfassung |
+| Bedienung | Globale Suche, Papierkorb für Entwürfe, Dark Mode und eigene Benachrichtigungsregeln |
+| Integrationen | Öffentliche API, Erweiterungsmodule und optional eine direkte Bankanbindung |
+
+Diese Ideen können sich mit den Rückmeldungen aus der Beta noch ändern.
+
+</details>
 
 ## Feedback
 
