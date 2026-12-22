@@ -174,6 +174,22 @@ Diese Ideen können sich mit den Rückmeldungen aus der Beta noch ändern.
 
 </details>
 
+## Geplante Module und ImmoKiste
+
+**Vor Version 1.0** wollen wir die Modulverwaltung mit einem internen Testmodul erproben. Jeder Mandant soll selbst entscheiden können, welche freigegebenen Module er aktiviert. In der App-Auswahl siehst du nur Anwendungen, für die du berechtigt bist.
+
+Über das Logo oben links sollst du zwischen Apps wechseln oder direkt eine häufig genutzte Aufgabe öffnen können. Wenn du oft wechselst, kannst du die App-Leiste links anheften. Der aktive Mandant und deine offenen Entwürfe sollen beim Wechsel erhalten bleiben.
+
+### ImmoKiste · Immobilienverwaltung nach Version 1.0
+
+Mit der geplanten **ImmoKiste** sollst du Immobilien und Wohneinheiten verwalten, Mietverträge zuordnen und Mieteingänge prüfen können. Die Übersicht zeigt im Entwurf, welche Wohnungen frei sind und wie viel Miete im laufenden Monat eingegangen ist. Für Dokumente und Versand soll ImmoKiste die vorhandenen Funktionen von BelegKiste nutzen.
+
+| App-Auswahl mit Schnellzugriffen | ImmoKiste mit angehefteter App-Leiste |
+| --- | --- |
+| [![Entwurf der App-Auswahl am BelegKiste-Logo](assets/planung/app-wechsel.png)](assets/planung/app-wechsel.png) | [![Entwurf der ImmoKiste mit Vermietungsstand und Mieteingängen](assets/planung/immokiste.png)](assets/planung/immokiste.png) |
+
+*Beide Bilder sind Konzeptentwürfe mit Beispieldaten. Die gezeigten Erweiterungen sind noch nicht verfügbar. ZeitKiste dient als Beispiel für eine weitere App.*
+
 ## Feedback
 
 Wenn du einen Fehler beschreibst, helfen uns die betroffene Ansicht, die letzten Schritte, das erwartete Ergebnis und die verwendete Version. Nutze erfundene Beispieldaten. Entferne Namen, Adressen, Bankdaten und Zugangsdaten aus Screenshots.
