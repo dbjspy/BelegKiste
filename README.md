@@ -13,6 +13,7 @@
 <p align="center">
   <img alt="Entwicklungsstand 0.7.0-alpha.1" src="https://img.shields.io/badge/Version-0.7.0--alpha.1-ffcd1c?style=flat-square">
   <img alt="Betrieb auf dem eigenen Server" src="https://img.shields.io/badge/Betrieb-Self--Hosting-174d91?style=flat-square">
+  <img alt="DSGVO – Datenschutz integriert" src="https://img.shields.io/badge/DSGVO-Datenschutz%20integriert-174d91?style=flat-square">
   <img alt="E-Rechnung mit ZUGFeRD und XRechnung" src="https://img.shields.io/badge/E--Rechnung-ZUGFeRD%20%C2%B7%20XRechnung-174d91?style=flat-square">
   <a href="https://github.com/dbjspy/BelegKiste/blob/HEAD/LICENSE"><img alt="Lizenz Apache 2.0" src="https://img.shields.io/badge/Lizenz-Apache%202.0-174d91?style=flat-square"></a>
 </p>
